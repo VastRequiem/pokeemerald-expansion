@@ -1294,7 +1294,7 @@ Double Battle: No
 AI: Smart Trainer
 
 Ledian
-Level: 16
+Level: 17
 Ability: Iron Fist
 Nature: Bold
 - Mach Punch
@@ -1302,14 +1302,14 @@ Nature: Bold
 - Supersonic
 - Bug Bite
 
-Pignite
-Level: 16
-Ability: Blaze
+Aipom
+Level: 17
+Ability: Inner Focus
 Nature: Timid
-- Ember
-- Rock Smash
-- Smog
-- Brutal Swing
+- Fake Out
+- Brick Break
+- Headbutt
+- Aerial Ace
 
 
 
@@ -1325,9 +1325,9 @@ Double Battle: No
 AI: Smart Trainer
 
 Sneasel_Hisui
-Level: 19
-Ability: Keen Eye
-Nature: Impish
+Level: 18
+Ability: Inner Focus
+Nature: Careful
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Fake Out
 - Poison Tail
@@ -1344,40 +1344,41 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Rock Smash
 - Icy Wind
 
-Hitmontop
-Level: 18
+Scraggy
+Level: 19
 Ability: Intimidate
-Nature: Quirky
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Rolling Kick
-- Aerial Ace
-- Gyro Ball
-- Quick Attack
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Headbutt
+- Iron Tail
+- Crunch
+- Brick Break
 
-Hitmonchan
+Pignite
 Level: 18
-Ability: Keen Eye
-Nature: Bashful
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Mach Punch
-- Fire Punch
+Ability: Blaze
+Nature: Careful
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Yawn
+- Flame Charge
+- Brick Break
+- Headbutt
+
+Machoke
+Level: 18
+Ability: Guts
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunder Punch
+- Rock Smash
 - Ice Punch
-
-Hitmonlee
-Level: 18
-Ability: Limber
-Nature: Docile
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Rolling Kick
 - Bullet Punch
-- Rock Tomb
-- Stomp
 
 Makuhita @ Eviolite
 Level: 20
-Ability: Thick Fat
+Ability: Guts
 Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 - Force Palm
 - Bullet Punch
